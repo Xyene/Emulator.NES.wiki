@@ -1,14 +1,15 @@
 This page lists games known to run well in Emulator.NES.
 
-* Donkey Kong
-* Super Mario Bros
-* The Legend of Zelda
+* Adventures of Lolo
 * Castlevania
 * Castlevania 2
-* Crazy Climber
 * Contra
+* Crazy Climber
+* Donkey Kong
+* Super Mario Bros
 * Final Fantasy I
 * Final Fantasy II
 * Fire Emblem Gaiden
-* Tetris
 * Senjou no Ookami
+* Tetris
+* The Legend of Zelda
