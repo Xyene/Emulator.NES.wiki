@@ -9,6 +9,7 @@ This page lists games known to run well in Emulator.NES.
 * Final Fantasy I
 * Final Fantasy II
 * Fire Emblem Gaiden
+* Mega Man
 * Senjou no Ookami
 * Super Mario Bros
 * Tetris
